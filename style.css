@@ -1,0 +1,43 @@
+.user-manager__title {
+  font-weight: 700;
+}
+
+.user-form__input {
+  border-radius: 0.3rem;
+}
+
+.user-form__checkbox {
+  cursor: pointer;
+}
+
+.user-form__submit {
+  font-weight: 500;
+}
+
+.user-list__title {
+  font-weight: 600;
+}
+
+.user-card {
+  border-left: 4px solid #0d6efd;
+}
+
+.user-card__name {
+  font-weight: 600;
+}
+
+.user-card__status {
+  font-size: 0.8rem;
+}
+
+.user-card__delete {
+  font-size: 0.75rem;
+}
+
+.user-stats__title {
+  font-weight: 600;
+}
+
+.user-stats__list {
+  max-width: 400px;
+}
